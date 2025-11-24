@@ -1,0 +1,10 @@
+{
+    "total_rows_canonical": 10,
+    "sources_count": {
+        "goodreads": 10,
+        "google_books": 10
+    },
+    "null_isbn13_percent": 0.0,
+    "null_price_percent": 70.0,
+    "execution_date": "2025-11-24T18:51:19.843720"
+}
